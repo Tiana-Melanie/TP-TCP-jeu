@@ -107,7 +107,7 @@ Dans un second terminal :
 
 ---
 
-## 🔄 Fonctionnement
+## Fonctionnement
 
 1. Le serveur crée une socket TCP.
 2. Il associe la socket à un port avec `bind()`.
@@ -117,7 +117,7 @@ Dans un second terminal :
 
 ---
 
-## 🎯 Objectifs pédagogiques
+## Objectifs pédagogiques
 
 * Comprendre le fonctionnement du protocole **TCP**
 * Implémenter une architecture **client-serveur**
@@ -126,12 +126,7 @@ Dans un second terminal :
 
 ---
 
-## 👩‍💻 Auteur
-
-**Tiana-Melanie Rabarison**
-Licence Informatique – Université Toulouse III
-
----
-
 ## 📜 Licence
 Projet réalisé dans un cadre pédagogique.
+**Tiana-Melanie Rabarison**
+Licence Informatique – Université Toulouse III
